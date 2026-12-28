@@ -1,5 +1,6 @@
 export const profile = {
   name: 'Neeti Nausran',
+  image: 'WhatsApp Image 2025-05-01 at 13.34.27_7e81fe82 copy.jpg',
   title: 'Associate | ACCA (12/13) | Finance & Audit Professional | Driving Impact & Growth',
   location: 'Gurugram, Haryana, India',
   about: 'I’m an ACCA candidate and finance strategist who enjoys turning complex numbers into clear stories that drive decisions. My journey spans global operational experience, where I’ve built scalable solutions and sharpened my eye for analysis. I like to think with the detail of an auditor, act with the vision of a strategist, and lead with the spirit of an entrepreneur. Beyond numbers, I’m passionate about creating impact and solving problems that matter.',

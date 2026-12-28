@@ -27,12 +27,13 @@ export default function Hero() {
             <a className="button button-ghost" href={profile.linkedIn} target="_blank" rel="noreferrer"><span className="linkedin-icon">in</span> LinkedIn</a>
           </div>
         </div>
-        <div className="hero-portrait" data-hero-item aria-label="Neeti Nausran initials badge">
+        <div className="hero-portrait" data-hero-item aria-label="Portrait of Neeti Nausran">
           <div className="portrait-ring portrait-ring-one" />
           <div className="portrait-ring portrait-ring-two" />
-          <div className="initials-card">
-            <span>NN</span>
-            <small>Finance<br />& audit</small>
+          <div className="portrait-photo">
+            <img src={`${import.meta.env.BASE_URL}${profile.image}`} alt="Neeti Nausran" />
+            <div className="photo-wash" />
+            <span className="photo-caption">Finance<br />& audit</span>
           </div>
           <span className="floating-label floating-label-top">ACCA 12/13</span>
           <span className="floating-label floating-label-bottom">Impact & growth</span>
